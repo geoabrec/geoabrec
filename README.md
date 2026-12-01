@@ -14,6 +14,7 @@ I love studying, reading, writing, and writing code. Plus, I figure spending mor
 
 ### Currently working:
 
+- [**Advent of Code 2026**](https://github.com/geoabrec/aoc-2026)
 - **Simple arithmetic CLI calculator written in Python**
 - **Boot.dev's Git course**
 
