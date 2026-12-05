@@ -19,7 +19,7 @@ I love studying, reading, writing, and writing code. Plus, I figure spending mor
 
 ### Next project:
 
-- **SPyC (Simple Python Calculator)**
+- **SPT (Simple Pomodoro Timer)**
 
 ### Shipped:
 
